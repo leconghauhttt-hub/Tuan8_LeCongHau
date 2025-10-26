@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="../Bai1/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../Bai1/script.js"></script>
+</head>
+<body>
+
+<form id="formDK">
+    <h2>ĐĂNG KÝ TÀI KHOẢN</h2>
+
+    <label>Tên đăng nhập:</label>
+    <input type="text" id="tenDN">
+    <span class="error" id="errTenDN"></span>
+
+    <label>Mật khẩu:</label>
+    <input type="password" id="matKhau">
+    <span class="error" id="errMatKhau"></span>
+
+    <label>Nhập lại mật khẩu:</label>
+    <input type="password" id="nhapLaiMK">
+    <span class="error" id="errNhapLaiMK"></span>
+
+    <hr>
+    <h3>THÔNG TIN CÁ NHÂN</h3>
+
+    <label>Họ và tên:</label>
+    <input type="text" id="hoTen">
+    <span class="error" id="errHoTen"></span>
+
+    <label>Ngày sinh:</label>
+    <input type="date" id="ngaySinh">
+    <span class="error" id="errNgaySinh"></span>
+
+    <label>Giới tính:</label>
+    <input type="radio" name="gt" value="Nam"> Nam
+    <input type="radio" name="gt" value="Nữ"> Nữ
+    <span class="error" id="errGT"></span>
+
+    <label>Địa chỉ:</label>
+    <input type="text" id="diaChi">
+    <span class="error" id="errDiaChi"></span>
+
+    <label>Điện thoại:</label>
+    <input type="text" id="dienThoai">
+    <span class="error" id="errDienThoai"></span>
+
+    <label>Email:</label>
+    <input type="email" id="email">
+    <span class="error" id="errEmail"></span>
+
+    <div class="btn">
+        <button type="submit">Đăng ký</button>
+        <button type="reset">Hủy</button>
+    </div>
+</form>
+
+</body>
+</html>
